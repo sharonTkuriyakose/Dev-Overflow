@@ -1,0 +1,10 @@
+# Environment Variables
+.env
+
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Production
+client/build/
+client/dist/
